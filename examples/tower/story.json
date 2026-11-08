@@ -1,0 +1,150 @@
+{
+ "title": "The Tower That Was Saved by a War",
+ "facts": "Leaning Tower of Pisa: foundations laid in August 1173; it began to sink in 1178, when work reached the second floor; the subsoil is weak and unstable; wars stopped work for most of a century and the ground settled meanwhile, without which it 'would almost certainly have toppled'; the bell chamber finished it in 1372. Source: https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa (read 2026-11-04).",
+ "size": [
+  540,
+  960
+ ],
+ "fps": 24,
+ "shots": [
+  {
+   "say": "They spent two hundred years building a tower that started falling over in year five.",
+   "dur": 4.3,
+   "place": "town",
+   "light": "noon",
+   "props": {
+    "tower": 5
+   },
+   "move": "push",
+   "fx": "flash",
+   "cast": [
+    {
+     "who": "mason",
+     "x": 0.26,
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "say": "It's Pisa, 1178, and the second floor is already sinking.",
+   "dur": 2.9,
+   "place": "town",
+   "light": "noon",
+   "props": {
+    "tower": 2
+   },
+   "move": "pan_right",
+   "cast": [
+    {
+     "who": "mason",
+     "x": 0.3,
+     "face": "worry"
+    },
+    {
+     "who": "boss",
+     "x": 0.72,
+     "face": "flat"
+    }
+   ]
+  },
+  {
+   "say": "The ground is soft, weak and unstable.",
+   "dur": 1.9,
+   "place": "field",
+   "light": "golden",
+   "move": "kick",
+   "fx": "dust",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.5,
+     "face": "worry"
+    }
+   ]
+  },
+  {
+   "say": "So what do they do? They keep building.",
+   "dur": 2.2,
+   "place": "town",
+   "light": "golden",
+   "props": {
+    "tower": 3
+   },
+   "move": "push",
+   "cast": [
+    {
+     "who": "mason",
+     "x": 0.26,
+     "face": "laugh"
+    },
+    {
+     "who": "boss",
+     "x": 0.74,
+     "face": "laugh"
+    }
+   ]
+  },
+  {
+   "say": "Then war stops the work for almost a century.",
+   "dur": 2.6,
+   "place": "night",
+   "light": "night",
+   "props": {
+    "tower": 3
+   },
+   "move": "pull",
+   "fx": "shake"
+  },
+  {
+   "say": "You see, that long pause gave the ground time to settle under the weight.",
+   "dur": 3.9,
+   "place": "night",
+   "light": "night",
+   "props": {
+    "tower": 3
+   },
+   "move": "push",
+   "fx": "stars",
+   "cast": [
+    {
+     "who": "boss",
+     "x": 0.26,
+     "face": "happy"
+    }
+   ]
+  },
+  {
+   "say": "Keep going, engineers think, and it topples.",
+   "dur": 2.2,
+   "place": "field",
+   "light": "noon",
+   "move": "kick",
+   "fx": "dust",
+   "cast": [
+    {
+     "who": "mason",
+     "x": 0.5,
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "say": "The war saved the mistake.",
+   "dur": 1.7,
+   "place": "town",
+   "light": "golden",
+   "props": {
+    "tower": 5
+   },
+   "move": "pull",
+   "fx": "notes",
+   "cast": [
+    {
+     "who": "tourist",
+     "x": 0.28,
+     "face": "happy"
+    }
+   ]
+  }
+ ]
+}

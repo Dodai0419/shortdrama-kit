@@ -1,0 +1,13 @@
+{
+  "name": "shortdrama-kit",
+  "owner": {
+    "name": "Dodai0419"
+  },
+  "plugins": [
+    {
+      "name": "shortdrama-kit",
+      "source": "./",
+      "description": "Turn one sentence into a vertical animated short: 8 skills, 21 genre templates, no API key."
+    }
+  ]
+}
