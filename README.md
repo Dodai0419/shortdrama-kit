@@ -278,3 +278,5 @@ python -m unittest discover -s tests -q
 ## License
 
 MIT
+
+For a transparent pixel-art sprite to use in your next scene, see [truepixel](https://github.com/Dodai0419/truepixel).
